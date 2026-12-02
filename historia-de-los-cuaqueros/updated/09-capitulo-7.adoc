@@ -23,7 +23,8 @@
 
 Cuando el rey Charles II había ascendido al trono,
 un hombre llamado Richard Blome publicó un libro titulado,
-[.book-title]#The Fanatic History,#footnote:[Es decir,
+[.book-title]#The Fanatic History,#^
+footnote:[Es decir,
 _Historia de los Fanáticos._]
 del que se decía que había sido publicado con la
 aprobación de los llamados teólogos ortodoxos,
@@ -203,7 +204,7 @@ traer de regreso a la unidad con ellos,
 a un hombre que había caído tan peligrosamente como sucedió con James Nayler.
 ¡Aquí que nadie insulte, sino que preste atención, no sea que en la hora de tentación,
 también se aparte! ¡Ni nadie diga con jactancia:
-Dónde está tu Dios! ¡Ni nadie blasfeme suponiendo que Su
+'`¿Dónde está tu Dios?`'! ¡Ni nadie blasfeme suponiendo que Su
 gracia no es suficiente para un hombre en tentación,
 porque el tentado puede apartarse o descuidar la enseñanza de ella!
 Ya que las transgresiones de David y de Pedro se
@@ -667,7 +668,7 @@ Esto hizo que Edward B. le escribiera de nuevo y le dijera:
 [.embedded-content-document.letter]
 --
 
-Piensa cuál es la razón, el por qué lo que dices que deseas que no se haga, ya está hecho.
+Piensa por qué lo que dices que deseas que no se haga ya está hecho.
 ¿Acaso no es para complacer a los hombres?
 ¿No manifiestas así que estás más dispuesto a complacer
 a los falsos maestros y a los hombres malvados de esta nación,
@@ -690,7 +691,7 @@ con una simple palabra de tu boca o pluma.
 
 Y con respecto a la luz de Cristo (en la que tropiezas),
 por medio de la cual todo hombre que viene al mundo es alumbrado, en resumen digo:
-Esta luz te es dada de Dios, y tú debes reconocerla como tú único maestro,
+Esta luz te es dada de Dios, y tú debes reconocerla como tu único maestro,
 por medio de ella recibir del Padre y ser guiado por ella en todas las cosas,
 si es que quieres heredar el reino de Dios.
 
@@ -970,7 +971,7 @@ El gobernador respondió: "`Por estar con su sombrero puesto en la iglesia.`"
 "`¿Por qué entonces enviaste a mi amigo a prisión por cosas tan frívolas?`"
 dijo G. Fox.
 Entonces el gobernador le preguntó si él creía en
-la elección y la condenación?`" "`Sí,`" dijo él,
+la elección y la condenación. "`Sí,`" dijo él,
 "`y tú estás en la condenación.`"
 
 Esto enfureció tanto al gobernador que le dijo a G. Fox
@@ -1156,7 +1157,7 @@ y cada una tenía nudos al final; y el palo a veces era tan largo,
 que el verdugo usaba ambas manos para golpear con más fuerza.
 
 Los siguientes en llegar fueron Christopher Holder y John Copeland,
-quienes había sido desterrados antes; y cuando llegaron a Salem,
+quienes habían sido desterrados antes; y cuando llegaron a Salem,
 un pueblo de la misma colonia, Holder habló unas pocas palabras en la reunión de ellos,
 después de que el sacerdote había terminado.
 Pero fue halado hacia atrás por el cabello,

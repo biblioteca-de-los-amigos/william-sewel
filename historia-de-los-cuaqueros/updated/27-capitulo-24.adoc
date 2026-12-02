@@ -5,7 +5,7 @@
 
 [.chapter-synopsis]
 * Carta de los Amigos a la reina cuando subió al trono
-* Carta de la Reunión Anual a la reina cuando declaró que mantendría el Ley de Tolerancia
+* Carta de la Reunión Anual a la reina cuando declaró que mantendría la Ley de Tolerancia
 * Relato de la vida y muerte de Margaret Fox
 * G. Keith y los frutos de la apostasía
 * Doctrina de los Amigos sobre la Luz y algunos relatos de sus testimonios
@@ -499,11 +499,7 @@ Y el bautismo era tanto una ceremonia judía como la circuncisión,
 porque según el relato de Maimónides,^
 footnote:[Moisés ben Maimón, comúnmente conocido como Maimónides,
 fue un conocido filósofo judío de la Edad Media.
-Véase Vid.
-John Leusdcn Philog.
-Hebrseo-mixt, Dissertat.
-xxi. de Proselyt.
-Sect. 1. pag. mihi 144.]
+Véase John Leusden, __Philologus Hebraeo-Mixtus__, disertación XXI, sección 1, pág. 144.]
 un gentil que deseaba ser recibido en el pacto de los judíos,
 tuvo que ser bautizado además de circuncidado, con lo cual se convirtió en un prosélito.
 A partir de lo cual se desprende evidentemente,
@@ -575,7 +571,7 @@ Salvador cuando le habla a Pedro acerca del lavamiento de pies:
 "`Si no te lavare, no tendrás parte conmigo;`" y a Sus discípulos: "`Pues si yo,
 el Señor y el Maestro, he lavado vuestros pies,
 vosotros también debéis lavaros los pies los unos a los
-otros`". Mucho más podría ser dicho de este tema,
+otros`"? Mucho más podría ser dicho de este tema,
 pero dado que Robert Barclay ha tratado este asunto ampliamente,
 el lector puede referirse a su [.book-title]#Apología de la Verdadera Teología Cristiana.#
 
@@ -927,12 +923,12 @@ No he sido negligente; mi jornada está cumplida.`"
 Sintiendo después que sus dolores aumentaban,
 oró pidiéndole al Señor que la ayudara a través de la agonía de la muerte;
 y poco después dijo: "`¡Dios mío, Dios mío, no me has abandonado,
-bendito sea Tu nombre para siempre.
+bendito sea Tu nombre para siempre!
 Oh, bendito Salvador mío,
 quien sufriste por mí y por toda la humanidad grandes
 dolores en tu cuerpo santo en la cruz,
 acuérdate de mí, Tu pobre sierva, en esta mi grande aflicción corporal.
-Mi confianza está en Ti, mi querido Señor. Ven, ven querido Señor Jesús, ven rápidamente;
+Mi confianza está en Ti, mi querido Señor. ¡Ven, ven, querido Señor Jesús, ven rápidamente;
 recibe mi alma, a Ti la entrego; ayúdame ahora en mis amargas punzadas!`"
 Entonces su esposo oró a Dios para que se complaciera en facilitarle el paso.
 Y ella no tuvo más punzadas,
@@ -1675,10 +1671,10 @@ Y como es conocido que nuestro principio es vivir en paz bajo el gobierno,
 así esperamos que siempre sea nuestra práctica, y mediante la ayuda de Dios,
 mostrarnos ser, con sincero afecto, tus fieles y obedientes súbditos.
 
-¡Qué el maravilloso Consejero y gran Preservador de los hombres,
+¡Que el maravilloso Consejero y gran Preservador de los hombres
 guíe al rey por medio de Su divina sabiduría; lo proteja mediante Su poder;
-le dé salud y largura de días aquí, y eterna felicidad en la otra vida.
-Qué Él bendiga a su descendencia real,
+le dé salud y largura de días aquí, y eterna felicidad en la otra vida!
+¡Que Él bendiga a su descendencia real,
 para que nunca deje de adornar el trono con un sucesor dotado de piedad y virtud!
 
 --
@@ -1944,7 +1940,7 @@ en el disfrute pacífico de nuestras libertades religiosas y Cristianas bajo ell
 y confiamos que el Dios de paz estará con ustedes hasta el fin.
 
 [.signed-section-closing]
-La gracia de nuestros Señor Jesucristo sea con sus espíritus.
+La gracia de nuestro Señor Jesucristo sea con sus espíritus.
 Amén.
 
 [.signed-section-closing]

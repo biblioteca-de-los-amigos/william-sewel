@@ -352,7 +352,7 @@ uno de unos trece años y el otro de unos dieciséis.
 Y cuando fueron llevados ante el teniente de la Torre,
 uno de los presentes dijo que suponía que no tenían dieciséis años, y que por lo tanto,
 no podían ser castigados por la ley.
-Pero otro respondió: "`Son lo suficiente mayores para ser azotados,
+Pero otro respondió: "`Son lo suficientemente mayores para ser azotados,
 y deben serlo por su religión.`"
 
 Así que fueron enviados a Bridewell,
@@ -1234,7 +1234,8 @@ Si te declaras no culpable, puedes ser escuchado.
 
 [.discourse-part]
 __John Crook:__
-Estas palabras están registradas en los estatutos 28 Edw. 3l. y 3; y en 42 Edw. 3.:
+Estas palabras están registradas en los estatutos de 28 Edw. III, capítulo 3,
+y de 42 Edw. III, capítulo 3:
 "`Ningún hombre debe ser capturado, ni encarcelado, ni obligado a responder,
 sin haber comparecido ante jueces, ni haberse registrado el asunto,
 sin haberse llevado a cabo el debido proceso, según la antigua ley de la tierra.
@@ -1344,7 +1345,7 @@ __John Crook:__
 Por tanto,
 que se haga una proclamación en el tribunal de que he sido traído por la fuerza,
 y que primero sea absuelto por proclamación, tal como ustedes deben hacerlo;
-ustedes deben _discernere per legem, quid sit juslum,_
+ustedes deben _discernere per legem, quid sit justum,_
 +++[+++determinar justicia por medio de la ley],
 y no hacer lo que les parezca bien ante sus propios ojos.
 
@@ -1556,7 +1557,7 @@ Pero al no haber un motivo, no deben presentarme el juramento la segunda vez,
 según la confesión de ustedes mismos, mucho menos, acusarme por negarme.
 
 [.discourse-part]
-__Juez:__ Si no te declaras, lo registraremos y se dictaré sentencia contra ti.
+__Juez:__ Si no te declaras, lo registraremos y se dictará sentencia contra ti.
 Por lo tanto, di culpable o no culpable, o de lo contrario, lo registraremos.
 +++[+++Entonces el secretario comenzó a registrarlo.]
 

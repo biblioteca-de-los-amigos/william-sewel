@@ -59,7 +59,7 @@ que ella respondió de la siguiente manera:
 --
 
 [.signed-section-context-open]
-Hereford, 2 de mayo de 1667
+Herford, 2 de mayo de 1677
 
 Esta carta, amigo, te informará que tus dos cartas fueron muy aceptadas,
 junto con tus deseos de que yo obtenga esas virtudes que pueden
@@ -106,13 +106,13 @@ Tu cariñosa amiga,
 Elizabeth
 
 [.signed-section-context-close]
-Hereford, 30 de agosto de 1677
+Herford, 30 de agosto de 1677
 
 --
 
 Esta correspondencia les dio oportunidad a William Penn y a Robert Barclay de ir a Herford,
 un pueblo en las fronteras de Paderborn, y hacerle a la mencionada princesa una visita,
-pues ella residía ahí. Con ella vivía Anna Mary, condesa de Homes;
+pues ella residía ahí. Con ella vivía Anna Maria, condesa de Hornes;
 y William Penn y Robert Barclay tuvieron una reunión con la princesa,
 la condesa y algunos otros, en una de las estancias de la princesa,
 para gran satisfacción de ellos.
@@ -165,9 +165,8 @@ donde entonces vivían algunos de sus amigos que después fueron a Pensilvania
 y se establecieron allí. Mientras William Penn estaba en el Palatinado,
 les escribió una epístola de exhortación^
 footnote:[Ver Penn`'s Travels in Holland, etc.
-// lint-disable invalid-characters `º`
-3º impresión, p. 77. t Ibid. p. 84.]
-a Elizabeth, princesa de Palatinado, y a Anna Mary, condesa de Homes.
+tercera impresión, p. 77. Ibid., p. 84.]
+a Elizabeth, princesa de Palatinado, y a Anna Maria, condesa de Hornes.
 Luego se fue a Heidelberg, la principal ciudad de Palatinado,
 para hablar con el príncipe elector, Charles Ludowick,
 hermano de la citada princesa Elizabeth,
@@ -488,10 +487,10 @@ Londres, 14 de diciembre de 1674
 --
 
 Después de pasar un tiempo en Embden, W. Penn se dirigió a Herford otra vez,
-donde fue recibido muy amablemente por la princesa Elizabeth y la condesa de Homes.
+donde fue recibido muy amablemente por la princesa Elizabeth y la condesa de Hornes.
 Se reunió más de una vez en la estancia de ella,
 donde la princesa fue tan alcanzada y afectada por su predicación que dijo:
-"`Estoy completamente convencida; pero ¡oh!, mis pecados son grandes!`"
+"`Estoy completamente convencida; pero ¡oh, mis pecados son grandes!`"
 Esto le dio oportunidad a W. Penn de hablarles a la princesa y a la condesa por separado,
 con respecto a sus condiciones particulares,
 lo cual causó una impresión profunda en sus mentes, especialmente en la de la condesa.
@@ -727,7 +726,7 @@ y te presentan a ti y a todos los de tu familia que aman a Jesús, la luz del mu
 su cariñoso amor.
 Tú me has enseñado a olvidar que eres una princesa, y por eso uso esta libertad;
 y a ese don de Dios en ti estoy manifiesto, y conozco mi integridad.
-Si te place, dale mi cariñoso saludo a A. M. de Homes, con el adjunto.
+Si te place, dale mi cariñoso saludo a A. M. de Hornes, con el adjunto.
 Querida princesa, no la estorbes, sino ayúdala.
 Es posible que se demande algo de ella,
 lo cual (considerando tus circunstancias) es posible que no se requiera aún de ti.
@@ -975,8 +974,8 @@ que cuando cuatro de los llamados Cuáqueros estaban viajando juntos,
 se consideró una transgresión cuando un quinto se
 unió a ellos que ni siquiera era de su sociedad.
 Y tan grande era el poder de ellos,
-que los informantes (algunas de las cuales a menudo era prostitutas,
-o las esposas de informantes) la tildaron de reunión,
+que los informantes (entre quienes a menudo había prostitutas
+o esposas de informantes) la tildaron de reunión,
 y por este motivo los bienes de las citadas cuatro personas fueron confiscados.
 Yo podría mencionar más actos abominables de este tipo, si no pensara que sería tedioso.
 Tales saqueos se le permitían entonces a cualquier tipo malo,
