@@ -790,9 +790,9 @@ Y en __1 Jac. c. 7,__^
 footnote:[Entiéndase año uno del reinado de James, cláusula 7.]
 se encuentran estas palabras:
 
-"`Todas las personas que anden mendingando;
+"`Todas las personas que anden mendigando;
 todas las personas ociosas que anden por cualquier condado,
-ya sea mendingando o usando cualquier arte sutil, o juegos o trucos ilegales,
+ya sea mendigando o usando cualquier arte sutil, o juegos o trucos ilegales,
 o pretendiendo que pueden decir la fortuna, o cualquier otra imaginación fantástica;
 todos los esgrimistas, domadores de osos,^
 footnote:[Los que entrenaban osos y los enfrentaban
@@ -989,7 +989,7 @@ para así no ensuciar sus mejores trajes.
 Luego la encerraron en una casa y regresaron a buscar a Mary Tomkins,
 a quien arrastraron de la misma manera; y viéndolo el padre de ellos,
 Thomas Roberts viejo, se lamentó y lloró:
-"`¡Qué desgracia que yo sea padre de hijos tan malvados.`"
+"`¡Qué desgracia que yo sea padre de hijos tan malvados!`"
 Pero parecía que no les importaba lo que su padre dijera.
 Este anciano había sido miembro de la iglesia en Dover por más de veinte años,
 pero como ya no frecuentaba el culto por causa de la degeneración de ellos,
@@ -1411,7 +1411,7 @@ donde el gobernador John Endicot le preguntó si era culpable o no.
 A esto el prisionero, que parece que hablaba muy poco inglés, respondió: "`No guilt.^
 footnote:[Culpable, en español.]`" Sobre esto Endicot dijo de manera burlona: "`No gelt,
 no hay dinero.`"
-Porque '`gheld`" significa dinero en holandés. De este modo,
+Porque '`gheld`' significa dinero en holandés. De este modo,
 las palabras y el sentido del holandés fueron burlonamente distorsionadas,
 y aunque no había una clara evidencia contra él, fue condenado a la horca.
 Pero como el holandés negaba haber cometido un acto indebido, la ejecución fue aplazada,
@@ -1604,7 +1604,7 @@ Y el sacerdote Manwaring,
 que había amenazado a T. Clark con procurar que se dictara
 una ley por medio de la cual le cortaran las orejas,
 una vez le escribió en una carta a Clark: "`Lamento que tu celo sobrepase tu moderación,
-y que ahora un garrote deba sacar de ti lo que él diablo ha inspirado.`"
+y que ahora un garrote deba sacar de ti lo que el diablo ha inspirado.`"
 Esto fue,
 porque T. Clark le había dicho que su conducta de
 ebriedad no era apropiada para un ministro del evangelio.
